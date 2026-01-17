@@ -17,6 +17,7 @@
             <th>#</th>
             <th>Producto</th>
             <th class="right">Precio</th>
+            <th></th>
           </tr>
         </thead>
         <tbody>
@@ -25,6 +26,7 @@
               <td class="muted">{{ p.id }}</td>
               <td>{{ p.title }}</td>
               <td class="right">${{ p.price }}</td>
+              <td> <a [routerLink]="['/productos', p.id]">Ver Producto</a></td>
             </tr>
           }
         </tbody>

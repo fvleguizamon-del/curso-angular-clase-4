@@ -1,1 +1,24 @@
-<p>productodetalle works!</p>
+<h1>Detalle de Producto</h1>
+  @if (cargando) {
+    <div class="state">Cargando...</div>
+  } @else if (error) {
+    <div class="state error">{{ error }}</div>
+  } @else{
+        @if (producto){
+            <h2>{{ producto.title }}</h2>
+
+            <p><b>Precio:</b> {{ producto.price }}</p>
+            <p><b>Categoria:</b> {{ producto.category }}</p>
+            <p>
+                <b>Rating:</b>
+                ⭐ {{ producto.rating.rate }} ({{ producto.rating.count }} opiniones)
+            </p>
+        }
+        @else {
+            
+            <p>No existe el producto.</p>
+                
+        }
+    }
+
+<p><a [routerLink]="['/productos']">← Volver</a></p>

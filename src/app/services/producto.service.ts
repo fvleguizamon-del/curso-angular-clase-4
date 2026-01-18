@@ -21,4 +21,7 @@ export class ProductoService {
   listar(): Observable<Producto[]> {
     return this.http.get<Producto[]>('https://fakestoreapi.com/products');
   }
+  obtenerPorId(id:Number):Observable<Producto> {
+    return this.http.get<Producto>('https://fakestoreapi.com/products/'+id);
+  }
 }

@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "curso-angular-clase3": {
+    "curso-angular-clase4": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "curso-angular-clase3:build:production"
+              "buildTarget": "curso-angular-clase4:build:production"
             },
             "development": {
-              "buildTarget": "curso-angular-clase3:build:development"
+              "buildTarget": "curso-angular-clase4:build:development"
             }
           },
           "defaultConfiguration": "development"
